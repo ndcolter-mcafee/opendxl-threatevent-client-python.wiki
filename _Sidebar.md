@@ -18,4 +18,4 @@ Examples
 
 * Basic
     * Events
-        * [[Basic Threat Event Callback Example|Basic Threat Event Example]]
+        * [[Basic Threat Event Callback Example|Basic Threat Event Callback Example]]
