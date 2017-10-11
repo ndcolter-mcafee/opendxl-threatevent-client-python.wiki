@@ -1,5 +1,4 @@
 # General FAQ
-=============
 
 The OpenDXL Threat Event Client is based on the [OpenDXL Python Client](https://github.com/opendxl/opendxl-client-python)
 
